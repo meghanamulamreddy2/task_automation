@@ -1,0 +1,10 @@
+boss@startup.io
+contact@last-stop.com
+dev.ops+alert@cloud.com
+help_desk@provider.com
+in@email.com
+info@domain.us
+john.doe@company.org
+marketing-team@service.net
+support@example.com
+test.123_abc@web-service.co.uk

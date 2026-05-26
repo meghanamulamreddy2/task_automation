@@ -1,0 +1,30 @@
+Welcome to the email extraction test file.
+This file contains various email addresses to test the automation script.
+
+Some regular emails:
+- support@example.com
+- john.doe@company.org
+- marketing-team@service.net
+
+Duplicates to test de-duplication:
+- support@example.com
+- john.doe@company.org
+
+Emails embedded in sentences:
+Contact our CEO at boss@startup.io for investment opportunities.
+Alternatively, reach out to help_desk@provider.com or info@domain.us.
+
+Invalid email-like strings (should NOT be matched):
+- user@domain
+- @company.com
+- user.name@.com
+- space in@email.com
+
+Emails with numbers and special characters:
+- test.123_abc@web-service.co.uk
+- dev.ops+alert@cloud.com
+
+More text to fill space and simulate a real document.
+Random words here and there.
+Final email: contact@last-stop.com
+Another duplicate: info@domain.us
